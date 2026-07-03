@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DepthFX Pro (Pixel 7a)</string>
+    <string name="status_permission_missing">Overlay Permission Required</string>
+    <string name="status_service_running">Lock Screen Depth Service Active</string>
+    <string name="btn_grant_permission">1. Grant Screen Overlay Permission</string>
+    <string name="btn_select_image">2. Upload Custom Photo from Gallery</string>
+    <string name="btn_start_service">3. Activate Lock Screen Depth Effect</string>
+    <string name="btn_stop_service">Deactivate Service</string>
+</resources>

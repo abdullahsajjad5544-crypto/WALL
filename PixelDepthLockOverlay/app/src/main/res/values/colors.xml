@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0A0C10</color>
+    <color name="bg_card">#12151C</color>
+    <color name="bg_elevated">#1B1F2A</color>
+    <color name="accent_cyan">#00F0FF</color>
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_green">#10B981</color>
+    <color name="text_white">#F0F4F8</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="clock_silver">#E5E9F0</color>
+</resources>
